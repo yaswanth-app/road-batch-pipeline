@@ -8,6 +8,7 @@ object RoadProcessor {
 
     if (lower.contains("mg")) "Mahatma Gandhi Road"
     else if (lower.contains("outer ring")) "Outer Ring Road"
+    else if (lower.contains("orr")) "Outer Ring Road"
     else name
   }
 
